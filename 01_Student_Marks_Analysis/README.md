@@ -169,7 +169,7 @@ Through this project, I practiced:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Shreyash Mete**
 
 B.Tech Information Technology Student
 
